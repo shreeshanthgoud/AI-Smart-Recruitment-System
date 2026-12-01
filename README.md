@@ -200,5 +200,3 @@ LLM output is non-deterministic, so tests check properties (valid JSON, required
 B.Tech CSE (AIML), Manav Rachna University
 
 - Email: shreeshanthgoud@gmail.com
-- GitHub: `TODO: add your profile link`
-- LinkedIn: `TODO: add your profile link`
